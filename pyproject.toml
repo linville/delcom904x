@@ -22,7 +22,7 @@ dependencies = [
   "hidapi==0.15.*",
 ]
 
-[project.optional-dependencies]
+[dependency-groups]
 dev = [
   "black==26.10.*",
   "build==1.6.*",

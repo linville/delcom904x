@@ -21,10 +21,9 @@ jobs:
         python-version: '3.14'
         cache: 'pip'
 
-    - name: Install CI Utilities
+    - name: Install Package w/ Dev Deps
       run: |
-        pip install pip-tools==7.*
-        pip-compile --extra dev -o - pyproject.toml | pip install -r /dev/stdin -U
+        pip install --group dev -e .
 
     - name: Lint
       run: |
